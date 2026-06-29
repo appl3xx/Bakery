@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Bakery</title>
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+       <div class="topnav">
+        <a class="active" href="#home">Home</a>
+        <a href="#Items">Items</a>
+        <a href="#Cart">Cart</a>
+        <a href="#Deals">Deals</a>
+        <a href="#Aboutus">About_Us</a>
+        <a href="#Contact">Contact_Us</a>
+       </div>
+       <div class="heading">
+        <h1>Welcome to My Bakery</h1>
+        <p>Freshly Baked Every Day. Delicious Cakes. Fresh Cookies</p>
+        <p>Where Happiness is Homemade.</p>
+       </div>
+       <div class="slider">
+        <img class="myslide" src="12.webp">
+        <img class="myslide" src="hi.avif">
+        <img class="myslide" src="14.jpeg">
+       </div>
+       <footer>
+        @All Copyright Reserved by Musfirah Noor
+       </footer>
+       <script>
+        var myindex=0;
+            carousel();
+            function carousel(){
+            var i;
+            var x=document.getElementsByClassName("myslide");
+            for(i=0;i<x.length;i++){
+                x[i].style.display="none"  
+                }
+            myindex++;
+            if(myindex>x.length){
+                myindex=1;
+            }
+            x[myindex-1].style.display="block";
+            setTimeout(carousel,3000);
+        }
+        </script>
+    </body>
+</html>
